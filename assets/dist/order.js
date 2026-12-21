@@ -1,0 +1,1 @@
+(()=>{"use strict";document.addEventListener("click",t=>{const e=t.target instanceof window.Element?t.target.closest("[data-fluko-tickets-confirm]"):null;var n;e&&(n=e.getAttribute("data-fluko-tickets-confirm"),!window.confirm(n))&&t.preventDefault()})})();

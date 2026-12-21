@@ -1,0 +1,2194 @@
+# Copyright (C) 2026 Vitalii Hura
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fluko QR Tickets for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fluko-qr-tickets-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-23T12:44:03+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: fluko-qr-tickets-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: fluko-qr-tickets-for-woocommerce.php
+msgid "Fluko QR Tickets for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: fluko-qr-tickets-for-woocommerce.php
+msgid "https://github.com/vitaliihura/fluko-qr-tickets-for-woocommerce-pb"
+msgstr ""
+
+#. Description of the plugin
+#: fluko-qr-tickets-for-woocommerce.php
+msgid "QR code tickets for any WooCommerce product: a ticket per unit, email with QR and PDF, and check-in from a phone browser."
+msgstr ""
+
+#. Author of the plugin
+#: fluko-qr-tickets-for-woocommerce.php
+msgid "Vitalii Hura"
+msgstr ""
+
+#. Author URI of the plugin
+#: fluko-qr-tickets-for-woocommerce.php
+msgid "https://vitaliihura.com"
+msgstr ""
+
+#: src/Admin/AttendanceTab.php:27
+#: src/Admin/SettingsPage.php:190
+msgid "Attendance"
+msgstr ""
+
+#: src/Admin/AttendanceTab.php:28
+msgid "Tickets in force per product and how many of them came at least once. Void tickets are not counted."
+msgstr ""
+
+#: src/Admin/AttendanceTab.php:31
+msgid "No tickets sold yet."
+msgstr ""
+
+#: src/Admin/AttendanceTab.php:36
+#: src/Admin/AttendanceTab.php:52
+#: src/Admin/TicketsTab.php:205
+msgid "Product"
+msgstr ""
+
+#: src/Admin/AttendanceTab.php:37
+#: src/Admin/AttendanceTab.php:63
+msgid "Sold"
+msgstr ""
+
+#: src/Admin/AttendanceTab.php:38
+#: src/Admin/AttendanceTab.php:64
+msgid "Came"
+msgstr ""
+
+#: src/Admin/AttendanceTab.php:39
+#: src/Admin/AttendanceTab.php:76
+msgid "CSV"
+msgstr ""
+
+#: src/Admin/AttendanceTab.php:61
+msgid "See the tickets"
+msgstr ""
+
+#. translators: 1: tickets that came, 2: tickets sold.
+#: src/Admin/AttendanceTab.php:71
+#, php-format
+msgid "%1$s of %2$s came"
+msgstr ""
+
+#: src/Admin/AttendanceTab.php:78
+msgid "Attendees"
+msgstr ""
+
+#: src/Admin/AttendanceTab.php:79
+#: src/Infrastructure/Privacy/TicketPrivacy.php:262
+msgid "Check-ins"
+msgstr ""
+
+#: src/Admin/CsvExport.php:66
+msgid "You are not allowed to export tickets."
+msgstr ""
+
+#: src/Admin/CsvExport.php:75
+msgid "Unknown export."
+msgstr ""
+
+#. translators: %s: ticket number.
+#: src/Admin/CsvExport.php:122
+#: src/Admin/CsvExport.php:201
+#: src/Infrastructure/Privacy/TicketPrivacy.php:242
+#: templates/emails/fluko-tickets.php:53
+#: templates/emails/plain/fluko-tickets.php:32
+#: templates/scanner-page.php:91
+#: templates/ticket-page.php:80
+#: templates/ticket-pdf.php:38
+msgid "Ticket number"
+msgstr ""
+
+#: src/Admin/CsvExport.php:123
+#: src/Admin/OrderTicketsBox.php:117
+#: src/Admin/OrderTicketsBox.php:133
+#: src/Admin/StaffTab.php:106
+#: src/Admin/StaffTab.php:117
+#: src/Admin/TicketsTab.php:214
+#: src/Admin/TicketsTab.php:269
+#: src/Admin/TicketsTab.php:308
+#: src/Infrastructure/Privacy/TicketPrivacy.php:245
+#: src/Kernel/Admin/Diagnostics.php:110
+msgid "Status"
+msgstr ""
+
+#: src/Admin/CsvExport.php:124
+#: src/Admin/TicketsTab.php:368
+msgid "Void reason"
+msgstr ""
+
+#: src/Admin/CsvExport.php:125
+#: src/Admin/OrderTicketsBox.php:116
+#: src/Admin/OrderTicketsBox.php:132
+#: src/Admin/TicketsTab.php:266
+#: src/Admin/TicketsTab.php:291
+#: src/Admin/TicketsTab.php:355
+#: src/Infrastructure/Privacy/TicketPrivacy.php:243
+msgid "Item"
+msgstr ""
+
+#: src/Admin/CsvExport.php:126
+#: src/Admin/ProductPanel.php:234
+#: src/Admin/TicketsTab.php:357
+msgid "Ticket type"
+msgstr ""
+
+#: src/Admin/CsvExport.php:127
+#: src/Admin/TicketsTab.php:268
+#: src/Admin/TicketsTab.php:307
+#: src/Admin/TicketsTab.php:363
+#: src/Infrastructure/Privacy/TicketPrivacy.php:244
+msgid "Order"
+msgstr ""
+
+#: src/Admin/CsvExport.php:128
+#: src/Admin/CsvExport.php:202
+#: src/Admin/TicketsTab.php:267
+#: src/Admin/TicketsTab.php:297
+#: src/Infrastructure/Privacy/TicketPrivacy.php:246
+msgid "Attendee"
+msgstr ""
+
+#: src/Admin/CsvExport.php:129
+#: src/Admin/SettingsTab.php:68
+#: src/Admin/TicketsTab.php:365
+#: src/Infrastructure/Privacy/TicketPrivacy.php:247
+#: src/Kernel/Admin/Diagnostics.php:213
+msgid "Email"
+msgstr ""
+
+#: src/Admin/CsvExport.php:130
+#: src/Infrastructure/Privacy/TicketPrivacy.php:250
+msgid "Entries left"
+msgstr ""
+
+#: src/Admin/CsvExport.php:131
+msgid "Entries in total"
+msgstr ""
+
+#: src/Admin/CsvExport.php:132
+#: src/Infrastructure/Privacy/TicketPrivacy.php:248
+msgid "Valid from"
+msgstr ""
+
+#: src/Admin/CsvExport.php:133
+#: src/Infrastructure/Privacy/TicketPrivacy.php:249
+msgid "Valid until"
+msgstr ""
+
+#: src/Admin/CsvExport.php:134
+#: src/Admin/TicketsTab.php:223
+#: src/Admin/TicketsTab.php:270
+#: src/Admin/TicketsTab.php:309
+#: src/Admin/TicketsTab.php:371
+#: src/Infrastructure/Privacy/TicketPrivacy.php:251
+msgid "Issued"
+msgstr ""
+
+#: src/Admin/CsvExport.php:135
+msgid "Last entry"
+msgstr ""
+
+#: src/Admin/CsvExport.php:200
+#: src/Admin/TicketsTab.php:400
+#: src/Admin/TicketsTab.php:409
+#: src/Kernel/Admin/Diagnostics.php:354
+#: src/Kernel/Admin/Diagnostics.php:363
+msgid "Time"
+msgstr ""
+
+#: src/Admin/CsvExport.php:203
+#: src/Admin/TicketsTab.php:401
+#: src/Admin/TicketsTab.php:410
+msgid "Result"
+msgstr ""
+
+#: src/Admin/CsvExport.php:204
+msgid "Taken back"
+msgstr ""
+
+#: src/Admin/CsvExport.php:205
+#: src/Admin/TicketsTab.php:402
+#: src/Admin/TicketsTab.php:421
+msgid "Checked by"
+msgstr ""
+
+#: src/Admin/CsvExport.php:206
+#: src/Admin/TicketsTab.php:403
+#: src/Admin/TicketsTab.php:422
+msgid "Device"
+msgstr ""
+
+#. translators: %d: staff link ID.
+#: src/Admin/CsvExport.php:235
+#, php-format
+msgid "Staff link #%d"
+msgstr ""
+
+#. translators: %d: user ID.
+#: src/Admin/CsvExport.php:245
+#, php-format
+msgid "User #%d"
+msgstr ""
+
+#: src/Admin/Labels.php:30
+msgid "Event on a date"
+msgstr ""
+
+#: src/Admin/Labels.php:31
+#: src/Admin/Labels.php:136
+msgid "Single visit"
+msgstr ""
+
+#: src/Admin/Labels.php:32
+msgid "Pass with several entries"
+msgstr ""
+
+#: src/Admin/Labels.php:42
+msgid "Until used"
+msgstr ""
+
+#: src/Admin/Labels.php:43
+msgid "Between dates"
+msgstr ""
+
+#: src/Admin/Labels.php:44
+msgid "Days from purchase"
+msgstr ""
+
+#: src/Admin/Labels.php:54
+msgid "Same as the product"
+msgstr ""
+
+#: src/Admin/Labels.php:55
+msgid "Own ticket settings"
+msgstr ""
+
+#: src/Admin/Labels.php:56
+msgid "No ticket"
+msgstr ""
+
+#: src/Admin/Labels.php:63
+msgid "The event has no start date. Tickets are valid at any time until used."
+msgstr ""
+
+#: src/Admin/Labels.php:64
+msgid "The event ends before it starts. The end is ignored: entry is open until the end of the start day."
+msgstr ""
+
+#: src/Admin/Labels.php:65
+msgid "The event is over. Tickets sold now cannot be used."
+msgstr ""
+
+#: src/Admin/Labels.php:66
+msgid "No dates are set. Tickets are valid at any time until used."
+msgstr ""
+
+#: src/Admin/Labels.php:67
+msgid "The last day is before the first one. The last day is ignored."
+msgstr ""
+
+#: src/Admin/Labels.php:68
+msgid "The last valid day has passed. Tickets sold now cannot be used."
+msgstr ""
+
+#: src/Admin/Labels.php:69
+msgid "The number of days is not set. Tickets are valid at any time until used."
+msgstr ""
+
+#: src/Admin/Labels.php:70
+msgid "A pass with one entry works like a single visit ticket."
+msgstr ""
+
+#: src/Admin/Labels.php:80
+#: src/Admin/ProductPanel.php:276
+#: src/Infrastructure/Delivery/TicketView.php:99
+#: src/Infrastructure/Delivery/TicketView.php:105
+msgid "Valid"
+msgstr ""
+
+#: src/Admin/Labels.php:81
+#: src/Infrastructure/Delivery/TicketView.php:98
+msgid "Used"
+msgstr ""
+
+#: src/Admin/Labels.php:82
+#: src/Admin/TicketActions.php:110
+#: src/Admin/TicketsTab.php:252
+msgid "Void"
+msgstr ""
+
+#: src/Admin/Labels.php:97
+#: src/Infrastructure/CheckIn/ScanReport.php:77
+msgid "Admitted"
+msgstr ""
+
+#: src/Admin/Labels.php:98
+#: src/Infrastructure/CheckIn/ScanReport.php:78
+msgid "Already used"
+msgstr ""
+
+#: src/Admin/Labels.php:99
+#: src/Infrastructure/CheckIn/ScanReport.php:79
+#: src/Infrastructure/Delivery/TicketView.php:97
+msgid "Not valid"
+msgstr ""
+
+#: src/Admin/Labels.php:100
+#: src/Infrastructure/CheckIn/ScanReport.php:80
+msgid "Too early"
+msgstr ""
+
+#: src/Admin/Labels.php:101
+#: src/Admin/StaffTab.php:273
+#: src/Infrastructure/CheckIn/ScanReport.php:81
+#: src/Infrastructure/Delivery/TicketView.php:104
+msgid "Expired"
+msgstr ""
+
+#: src/Admin/Labels.php:102
+#: src/Infrastructure/CheckIn/ScanReport.php:82
+msgid "Wrong ticket"
+msgstr ""
+
+#: src/Admin/Labels.php:103
+#: src/Infrastructure/CheckIn/ScanReport.php:83
+#: templates/ticket-missing.php:25
+#: templates/ticket-missing.php:31
+msgid "Ticket not found"
+msgstr ""
+
+#: src/Admin/Labels.php:104
+#: src/Infrastructure/CheckIn/ScanReport.php:84
+msgid "Entry taken back"
+msgstr ""
+
+#: src/Admin/Labels.php:105
+#: src/Infrastructure/CheckIn/ScanReport.php:85
+msgid "Nothing to take back"
+msgstr ""
+
+#: src/Admin/Labels.php:112
+msgid "Refunded"
+msgstr ""
+
+#: src/Admin/Labels.php:113
+msgid "Order not paid"
+msgstr ""
+
+#: src/Admin/Labels.php:114
+msgid "Voided by hand"
+msgstr ""
+
+#: src/Admin/Labels.php:115
+msgid "Replaced by a new ticket"
+msgstr ""
+
+#: src/Admin/Labels.php:116
+msgid "Removed from the order"
+msgstr ""
+
+#: src/Admin/Labels.php:129
+msgid "Event, no date"
+msgstr ""
+
+#. translators: %d: number of entries of a pass.
+#: src/Admin/Labels.php:135
+#, php-format
+msgid "Pass, %d entry"
+msgid_plural "Pass, %d entries"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of days a ticket stays valid.
+#: src/Admin/Labels.php:141
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: last valid date.
+#: src/Admin/Labels.php:144
+#: src/Infrastructure/Delivery/TicketView.php:140
+#, php-format
+msgid "until %s"
+msgstr ""
+
+#. translators: %s: first valid date.
+#: src/Admin/Labels.php:146
+#: src/Infrastructure/Delivery/TicketView.php:142
+#, php-format
+msgid "from %s"
+msgstr ""
+
+#: src/Admin/OrderBulkSend.php:47
+msgid "Send QR tickets to customers"
+msgstr ""
+
+#. translators: %s: user name.
+#: src/Admin/OrderBulkSend.php:71
+#: src/Admin/TicketActions.php:102
+#, php-format
+msgid "QR tickets sent to the customer again by %s."
+msgstr ""
+
+#. translators: %d: number of orders.
+#: src/Admin/OrderBulkSend.php:95
+#, php-format
+msgid "QR tickets went out for %d order."
+msgid_plural "QR tickets went out for %d orders."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of orders.
+#: src/Admin/OrderBulkSend.php:102
+#, php-format
+msgid "%d order was skipped: no tickets in force, no email address, or more than 50 orders at once."
+msgid_plural "%d orders were skipped: no tickets in force, no email address, or more than 50 orders at once."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/OrderTicketsBox.php:64
+#: src/Infrastructure/Delivery/Mail/TicketsEmail.php:61
+#: src/Infrastructure/Privacy/TicketPrivacy.php:64
+#: src/Infrastructure/Privacy/TicketPrivacy.php:79
+#: src/Infrastructure/Privacy/TicketPrivacy.php:97
+msgid "QR tickets"
+msgstr ""
+
+#. translators: %d: number of tickets that can be used.
+#: src/Admin/OrderTicketsBox.php:91
+#, php-format
+msgid "%d ticket in force"
+msgid_plural "%d tickets in force"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/OrderTicketsBox.php:93
+msgid "One per paid unit, refunded units left out."
+msgstr ""
+
+#: src/Admin/OrderTicketsBox.php:98
+msgid "Send the tickets to the customer"
+msgstr ""
+
+#: src/Admin/OrderTicketsBox.php:103
+msgid "Tickets are issued once the order is paid: in the Processing or Completed status."
+msgstr ""
+
+#: src/Admin/OrderTicketsBox.php:107
+msgid "The tickets do not match the order. This happens when the order was changed past the usual WooCommerce events."
+msgstr ""
+
+#: src/Admin/OrderTicketsBox.php:108
+msgid "Put the tickets right"
+msgstr ""
+
+#: src/Admin/OrderTicketsBox.php:115
+#: src/Admin/OrderTicketsBox.php:124
+#: src/Admin/ProductList.php:52
+#: src/Admin/ProductList.php:58
+#: src/Admin/ProductPanel.php:89
+#: src/Admin/TicketsTab.php:265
+#: src/Admin/TicketsTab.php:288
+#: templates/scanner-page.php:32
+#: templates/ticket-page.php:27
+#: templates/ticket-pdf.php:32
+msgid "Ticket"
+msgstr ""
+
+#: src/Admin/OrderTicketsBox.php:118
+#: src/Admin/OrderTicketsBox.php:134
+#: src/Admin/StaffTab.php:107
+#: src/Admin/StaffTab.php:118
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/OrderTicketsBox.php:127
+#: src/Admin/TicketsTab.php:376
+msgid "Open the ticket page"
+msgstr ""
+
+#: src/Admin/OrderTicketsBox.php:155
+msgid "You are not allowed to change the tickets of this order."
+msgstr ""
+
+#: src/Admin/OrderTicketsBox.php:161
+msgid "The order does not exist."
+msgstr ""
+
+#. translators: 1: entries left, 2: entries in total.
+#: src/Admin/OrderTicketsBox.php:192
+#: src/Admin/TicketsTab.php:561
+#, php-format
+msgid "%1$d of %2$d entries left"
+msgstr ""
+
+#: src/Admin/ProductList.php:89
+msgid "Filter by QR ticket"
+msgstr ""
+
+#: src/Admin/ProductList.php:91
+msgid "With and without tickets"
+msgstr ""
+
+#: src/Admin/ProductList.php:92
+msgid "QR tickets only"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:66
+#: src/Admin/ProductPanel.php:145
+msgid "QR ticket"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:67
+msgid "Every unit bought gets its own ticket with a QR code, checked at the entrance."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:109
+msgid "Check the ticket settings"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:237
+msgid "An event has a date. A single visit and a pass can be used on any day while they are valid."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:243
+msgid "Starts"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:247
+msgid "Store time. Without an end, entry is open until the end of this day."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:249
+msgid "Ends"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:253
+msgid "Optional. Entry is open until this time."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:255
+msgid "Entry opens"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:259
+msgid "Minutes before the start. 0 opens entry at the start."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:262
+msgid "Venue"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:264
+msgid "Hall, address or online"
+msgstr ""
+
+#. translators: 1: entries left, 2: entries in total.
+#: src/Admin/ProductPanel.php:269
+#: src/Infrastructure/Delivery/TicketView.php:65
+msgid "Entries"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:274
+msgid "How many times one ticket lets its holder in."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:281
+msgid "First day"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:286
+msgid "Last day"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:291
+msgid "Both days are included. Leave one empty for no limit on that side."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:293
+msgid "Days"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:301
+msgid "The day of purchase counts as the first day."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:306
+msgid "Terms on the ticket"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:309
+msgid "For example, refund and exchange conditions"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:311
+msgid "Shown in the ticket email and on the ticket page."
+msgstr ""
+
+#. translators: 1: variation name, 2: description of a problem.
+#: src/Admin/ProductPanel.php:339
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:58
+#: src/Admin/SettingsPage.php:59
+msgid "Fluko QR Tickets"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:77
+#: src/Admin/SettingsPage.php:192
+#: templates/scanner-page.php:41
+#: templates/scanner-page.php:109
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:117
+msgid "Copied"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:118
+msgid "Logo for tickets"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:119
+msgid "Use this image"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:126
+msgid "You are not allowed to open this page."
+msgstr ""
+
+#. translators: %s: plugin version.
+#: src/Admin/SettingsPage.php:138
+#, php-format
+msgid "version %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:141
+msgid "QR Tickets"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:142
+msgid "Tickets of paid orders, check-in at the door and staff links."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:145
+#: src/Kernel/Health/SiteHealth.php:129
+msgid "Safe mode"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:150
+#: templates/ticket-page.php:68
+msgid "Open the scanner"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:156
+msgid "Plugin sections"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:168
+msgid "Saved."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:189
+#: src/Admin/TicketsTab.php:192
+#: src/Frontend/CustomerTickets.php:146
+#: src/Frontend/CustomerTickets.php:158
+msgid "Tickets"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:191
+#: src/Admin/StaffTab.php:90
+msgid "Staff links"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:193
+msgid "Diagnostics"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:31
+msgid "Ticket look"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:32
+msgid "Shown on the ticket page and in the PDF. The email uses the header image and colours set for all WooCommerce emails."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:35
+msgid "Logo"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:39
+msgid "Choose an image"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:40
+msgid "Remove"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:42
+msgid "PNG or JPEG from the media library, at most 60 px high on the ticket. Without a logo the shop name stays alone."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:45
+msgid "Colour"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:47
+msgid "The band along the top of the ticket. Text stays black on white, so any colour keeps the ticket readable."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:53
+#: src/Frontend/ScannerPage.php:104
+msgid "Scanner"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:57
+msgid "Show attendee names on the scanner"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:60
+msgid "Staff can then compare the name with the person at the door. Turn it off when names must not be seen on volunteer phones."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:64
+msgid "Issuing and email"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:66
+msgid "Tickets are issued"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:67
+msgid "When the order is paid: Processing or Completed. Cancelled, failed and refunded orders void their tickets."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:69
+msgid "The Tickets email goes to the customer with the QR codes and a PDF. Its subject, heading and on or off are set in WooCommerce."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:72
+msgid "Email settings"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:77
+msgid "Data"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:81
+msgid "Delete all tickets, check-ins, staff links and logs when the plugin is deleted"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:84
+msgid "Off by default: deleting the plugin by mistake keeps the tickets your customers hold. Deactivating never deletes anything."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:87
+msgid "Attendee names and emails"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:93
+msgid "Keep with the order"
+msgstr ""
+
+#. translators: %d: number of days.
+#: src/Admin/SettingsTab.php:95
+#, php-format
+msgid "Remove %d day after the ticket ends"
+msgid_plural "Remove %d days after the ticket ends"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/SettingsTab.php:100
+msgid "Removed names and emails leave the tickets, the check-in log and the exports. Ticket numbers and the attendance figures stay. Tickets without an end date keep them until the order data is removed. Privacy requests in Tools follow the WooCommerce rule for order data."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:105
+msgid "Save changes"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:112
+msgid "Test ticket"
+msgstr ""
+
+#. translators: %s: email address.
+#: src/Admin/SettingsTab.php:116
+#, php-format
+msgid "See the email, the ticket page and the PDF as a customer does. A completed order at zero price, marked as a test, sends one ticket to %s. Save the changes above first."
+msgstr ""
+
+#: src/Admin/StaffTab.php:47
+msgid "You are not allowed to change staff links."
+msgstr ""
+
+#. translators: %s: name of the staff link.
+#: src/Admin/StaffTab.php:59
+#, php-format
+msgid "The link %s no longer works. Phones that used it are signed out at the next scan."
+msgstr ""
+
+#: src/Admin/StaffTab.php:61
+msgid "The link could not be turned off. Reload the page and try again."
+msgstr ""
+
+#: src/Admin/StaffTab.php:91
+msgid "A personal link opens the scanner on the phone of a volunteer or temporary staff without a WordPress account. Staff with an account sign in instead: administrators, shop managers and the Ticket checker role can check tickets."
+msgstr ""
+
+#: src/Admin/StaffTab.php:93
+msgid "New link"
+msgstr ""
+
+#: src/Admin/StaffTab.php:97
+msgid "No staff links yet."
+msgstr ""
+
+#: src/Admin/StaffTab.php:102
+#: src/Admin/StaffTab.php:113
+#: src/Admin/StaffTab.php:152
+#: src/Infrastructure/Delivery/TicketView.php:71
+#: templates/scanner-page.php:33
+msgid "Name"
+msgstr ""
+
+#: src/Admin/StaffTab.php:103
+#: src/Admin/StaffTab.php:114
+msgid "Checks"
+msgstr ""
+
+#: src/Admin/StaffTab.php:104
+#: src/Admin/StaffTab.php:115
+#: src/Admin/StaffTab.php:158
+msgid "Works until"
+msgstr ""
+
+#: src/Admin/StaffTab.php:105
+#: src/Admin/StaffTab.php:116
+msgid "Last used"
+msgstr ""
+
+#: src/Admin/StaffTab.php:115
+msgid "No end date"
+msgstr ""
+
+#: src/Admin/StaffTab.php:116
+msgid "Not yet"
+msgstr ""
+
+#: src/Admin/StaffTab.php:126
+msgid "Turn this link off? The phones that use it stop checking tickets at once."
+msgstr ""
+
+#: src/Admin/StaffTab.php:126
+msgid "Turn off"
+msgstr ""
+
+#: src/Admin/StaffTab.php:141
+msgid "New staff link"
+msgstr ""
+
+#: src/Admin/StaffTab.php:142
+msgid "Close"
+msgstr ""
+
+#: src/Admin/StaffTab.php:154
+msgid "Main entrance, Olena"
+msgstr ""
+
+#: src/Admin/StaffTab.php:155
+msgid "Shown on the scanner and in the check-in log."
+msgstr ""
+
+#: src/Admin/StaffTab.php:160
+msgid "To the end of that day in the shop time zone. Leave empty to keep the link until you turn it off."
+msgstr ""
+
+#: src/Admin/StaffTab.php:163
+msgid "Tickets it checks"
+msgstr ""
+
+#: src/Admin/StaffTab.php:165
+msgid "No ticket products yet: the link will check every ticket."
+msgstr ""
+
+#: src/Admin/StaffTab.php:173
+msgid "With nothing picked, the link checks every ticket."
+msgstr ""
+
+#: src/Admin/StaffTab.php:179
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/StaffTab.php:180
+msgid "Make the link"
+msgstr ""
+
+#: src/Admin/StaffTab.php:193
+msgid "Give the link a name, such as the entrance or the person."
+msgstr ""
+
+#: src/Admin/StaffTab.php:204
+msgid "The end date is not a date. Pick it in the calendar or leave it empty."
+msgstr ""
+
+#: src/Admin/StaffTab.php:213
+msgid "The end date has passed. Pick today or a later day."
+msgstr ""
+
+#. translators: %s: name of the staff link.
+#: src/Admin/StaffTab.php:243
+#, php-format
+msgid "QR code of the staff link %s"
+msgstr ""
+
+#. translators: %s: name of the staff link.
+#: src/Admin/StaffTab.php:249
+#, php-format
+msgid "Link for %s is ready"
+msgstr ""
+
+#: src/Admin/StaffTab.php:252
+msgid "This link is shown once. Copy it or scan the QR code with the staff phone now. Anyone with the link can check tickets until you turn it off."
+msgstr ""
+
+#: src/Admin/StaffTab.php:258
+msgid "On the staff phone, open the camera and point it at the code, or send the link in a private message. The scanner remembers the link, so the next time it opens from the bookmark or the home screen."
+msgstr ""
+
+#: src/Admin/StaffTab.php:261
+msgid "Copy"
+msgstr ""
+
+#: src/Admin/StaffTab.php:272
+msgid "Turned off"
+msgstr ""
+
+#: src/Admin/StaffTab.php:274
+msgid "Works"
+msgstr ""
+
+#: src/Admin/StaffTab.php:284
+#: src/Admin/TicketsTab.php:325
+msgid "All tickets"
+msgstr ""
+
+#: src/Admin/TestTicket.php:40
+msgid "Pick a product that has the QR ticket box ticked."
+msgstr ""
+
+#: src/Admin/TestTicket.php:44
+msgid "Your account has no email address to send the ticket to."
+msgstr ""
+
+#: src/Admin/TestTicket.php:50
+msgid "WooCommerce did not create the order. Try again or check the WooCommerce logs."
+msgstr ""
+
+#: src/Admin/TestTicket.php:57
+msgid "Test ticket, no payment"
+msgstr ""
+
+#. translators: %s: user name.
+#: src/Admin/TestTicket.php:70
+#, php-format
+msgid "Test order for Fluko QR Tickets made by %s. Its ticket works like a sold one. Delete or refund the order when you are done to void the ticket."
+msgstr ""
+
+#: src/Admin/TestTicket.php:116
+msgid "Ticket product"
+msgstr ""
+
+#: src/Admin/TestTicket.php:122
+msgid "Send a test ticket"
+msgstr ""
+
+#: src/Admin/TicketActions.php:111
+msgid "Restore"
+msgstr ""
+
+#: src/Admin/TicketActions.php:112
+msgid "Reissue"
+msgstr ""
+
+#: src/Admin/TicketActions.php:113
+msgid "Send again"
+msgstr ""
+
+#: src/Admin/TicketActions.php:125
+msgid "Reissue this ticket? The old QR code and number stop working at once."
+msgstr ""
+
+#: src/Admin/TicketActions.php:126
+msgid "Void this ticket? It stops letting anyone in. You can restore it later."
+msgstr ""
+
+#: src/Admin/TicketActions.php:137
+msgid "The tickets match the order now."
+msgstr ""
+
+#: src/Admin/TicketActions.php:138
+msgid "The tickets already matched the order."
+msgstr ""
+
+#: src/Admin/TicketActions.php:139
+msgid "The ticket is void."
+msgstr ""
+
+#: src/Admin/TicketActions.php:140
+msgid "The ticket is restored."
+msgstr ""
+
+#: src/Admin/TicketActions.php:141
+msgid "A new ticket replaced the old one and went to the customer by email."
+msgstr ""
+
+#: src/Admin/TicketActions.php:142
+msgid "The tickets went to the customer by email."
+msgstr ""
+
+#: src/Admin/TicketActions.php:143
+msgid "The tickets were not sent. Check that the QR tickets email is on in WooCommerce, Settings, Emails, and that the order has an email address."
+msgstr ""
+
+#: src/Admin/TicketActions.php:144
+msgid "The ticket could not be changed. Reload the page and try again."
+msgstr ""
+
+#. translators: 1: ticket number, 2: user name.
+#: src/Admin/TicketActions.php:157
+#, php-format
+msgid "QR ticket %1$s voided by %2$s."
+msgstr ""
+
+#. translators: 1: ticket number, 2: user name.
+#: src/Admin/TicketActions.php:159
+#, php-format
+msgid "QR ticket %1$s restored by %2$s."
+msgstr ""
+
+#. translators: 1: ticket number, 2: user name.
+#: src/Admin/TicketActions.php:161
+#, php-format
+msgid "QR ticket %1$s reissued by %2$s."
+msgstr ""
+
+#. translators: %d: product ID.
+#: src/Admin/TicketProducts.php:52
+#: src/Infrastructure/CheckIn/Gate.php:124
+#, php-format
+msgid "Product #%d"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:82
+#: src/Admin/TicketsTab.php:329
+msgid "The ticket does not exist any more."
+msgstr ""
+
+#: src/Admin/TicketsTab.php:112
+msgid "Tick the tickets and pick an action first."
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Admin/TicketsTab.php:134
+#, php-format
+msgid "Order #%s was made, but no ticket was issued. Open the order and check its QR tickets box."
+msgstr ""
+
+#. translators: 1: order number, 2: email address.
+#: src/Admin/TicketsTab.php:137
+#, php-format
+msgid "Test order #%1$s is completed and its ticket went to %2$s. Scan the QR code from the email with the scanner below."
+msgstr ""
+
+#: src/Admin/TicketsTab.php:193
+msgid "Every ticket of every order, the newest first. Search by number, attendee, email or order number."
+msgstr ""
+
+#: src/Admin/TicketsTab.php:195
+msgid "Export CSV"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:201
+msgid "Search"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:207
+msgid "All products"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:216
+msgid "Any status"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:225
+msgid "Issued from"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:228
+msgid "Issued to"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:232
+#: src/Kernel/Admin/Diagnostics.php:439
+msgid "Show"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:234
+msgid "Clear"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:240
+msgid "No tickets yet. They appear here as soon as an order with a ticket product is paid."
+msgstr ""
+
+#: src/Admin/TicketsTab.php:240
+msgid "No tickets match this search."
+msgstr ""
+
+#: src/Admin/TicketsTab.php:248
+msgid "Action for the ticked tickets"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:250
+msgid "With the ticked tickets"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:251
+msgid "Send to the customers again"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:254
+msgid "Void the ticked tickets? They stop letting anyone in. Each can be restored on its own screen."
+msgstr ""
+
+#: src/Admin/TicketsTab.php:254
+#: src/Kernel/Admin/Diagnostics.php:191
+msgid "Apply"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:262
+msgid "Tick all tickets on this page"
+msgstr ""
+
+#. translators: %s: ticket number.
+#: src/Admin/TicketsTab.php:283
+#, php-format
+msgid "Tick ticket %s"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:300
+#: src/Admin/TicketsTab.php:366
+msgid "Personal data removed"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:302
+msgid "No name yet"
+msgstr ""
+
+#. translators: %s: ticket number.
+#: src/Admin/TicketsTab.php:347
+#, php-format
+msgid "Ticket %s"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:377
+#: templates/emails/fluko-tickets.php:61
+msgid "PDF"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:393
+msgid "Check-in log"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:395
+msgid "Not scanned yet."
+msgstr ""
+
+#. translators: %s: date and time.
+#: src/Admin/TicketsTab.php:416
+#, php-format
+msgid "Taken back %s"
+msgstr ""
+
+#. translators: %s: ticket number.
+#: src/Admin/TicketsTab.php:436
+#: templates/emails/fluko-tickets.php:52
+#, php-format
+msgid "QR code of ticket %s"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:438
+msgid "The same code the customer has. The link in it is a pass: do not share it."
+msgstr ""
+
+#: src/Admin/TicketsTab.php:455
+msgid "First steps"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:456
+msgid "Four steps to see a ticket the way a customer gets it and check it in at the door. This card goes away after the first scan."
+msgstr ""
+
+#: src/Admin/TicketsTab.php:461
+msgid "Hide"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:466
+msgid "Make a product a ticket"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:467
+msgid "Tick QR ticket next to Virtual in the product data and set the event date or the number of entries on the Ticket tab."
+msgstr ""
+
+#: src/Admin/TicketsTab.php:469
+msgid "Ticket products"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:469
+msgid "Add a product"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:473
+msgid "Send a test ticket to yourself"
+msgstr ""
+
+#. translators: %s: email address.
+#: src/Admin/TicketsTab.php:477
+#, php-format
+msgid "Makes a completed order at zero price, marked as a test, and sends its ticket to %s. Other WooCommerce emails for it stay off."
+msgstr ""
+
+#: src/Admin/TicketsTab.php:485
+msgid "Open the scanner on your phone"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:486
+msgid "Point the phone camera at this code and sign in with your account there. Volunteers without an account get a staff link instead."
+msgstr ""
+
+#: src/Admin/TicketsTab.php:488
+msgid "QR code of the scanner address"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:492
+msgid "Scan the ticket from the email"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:493
+msgid "The scanner says Admitted, and the entry shows in the log on the ticket screen. A second scan of the same code says Already used."
+msgstr ""
+
+#. translators: %d: number of orders.
+#: src/Admin/TicketsTab.php:540
+#, php-format
+msgid "Tickets sent again for %d order."
+msgid_plural "Tickets sent again for %d orders."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of tickets.
+#: src/Admin/TicketsTab.php:542
+#, php-format
+msgid "%d ticket voided."
+msgid_plural "%d tickets voided."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of tickets or orders left as they were.
+#: src/Admin/TicketsTab.php:546
+#, php-format
+msgid "%d left as it was: void already or the order is not paid."
+msgid_plural "%d left as they were: void already or the order is not paid."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/TicketsTab.php:581
+msgid "Test"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:593
+msgid "Ticket pages"
+msgstr ""
+
+#. translators: 1: first ticket on the page, 2: last ticket on the page, 3: number of tickets.
+#: src/Admin/TicketsTab.php:598
+#, php-format
+msgid "Tickets %1$d to %2$d of more than %3$s. Narrow the search to see the rest."
+msgstr ""
+
+#. translators: 1: first ticket on the page, 2: last ticket on the page, 3: number of tickets.
+#: src/Admin/TicketsTab.php:600
+#, php-format
+msgid "Tickets %1$d to %2$d of %3$s"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:606
+#: src/Kernel/Admin/Diagnostics.php:381
+msgid "Newer"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:609
+#: src/Kernel/Admin/Diagnostics.php:384
+msgid "Older"
+msgstr ""
+
+#: src/Admin/TicketsTab.php:630
+msgid "You are not allowed to change tickets."
+msgstr ""
+
+#: src/Api/CheckInController.php:92
+#: src/Api/CheckInController.php:162
+msgid "Sign in with an account that can check tickets, or open the staff link again."
+msgstr ""
+
+#. translators: %d: seconds to wait.
+#: src/Api/CheckInController.php:171
+#, php-format
+msgid "Too many scans. Try again in %d second."
+msgid_plural "Too many scans. Try again in %d seconds."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Api/CheckInController.php:184
+#: src/Frontend/ScannerPage.php:99
+msgid "The scan was not saved. Try again."
+msgstr ""
+
+#: src/Api/StatusController.php:54
+msgid "The status could not be read."
+msgstr ""
+
+#: src/Frontend/ScannerPage.php:93
+msgid "The camera works only on a secure https address. Type the ticket number below instead."
+msgstr ""
+
+#: src/Frontend/ScannerPage.php:94
+msgid "The browser did not allow the camera. Allow it in the site settings of the browser and try again, or type the number below."
+msgstr ""
+
+#: src/Frontend/ScannerPage.php:95
+msgid "No camera was found on this device. Type the ticket number below instead."
+msgstr ""
+
+#: src/Frontend/ScannerPage.php:96
+msgid "The camera did not start. Close other apps that use it and try again."
+msgstr ""
+
+#: src/Frontend/ScannerPage.php:97
+msgid "The code reader did not load. Reload the page or type the ticket number below."
+msgstr ""
+
+#: src/Frontend/ScannerPage.php:98
+msgid "No connection. The ticket was not checked, try again."
+msgstr ""
+
+#: src/Frontend/ScannerPage.php:100
+msgid "No tickets have been sold yet."
+msgstr ""
+
+#: src/Frontend/ScannerPage.php:101
+msgid "Take back"
+msgstr ""
+
+#. translators: %s: name of the staff link or user.
+#: src/Frontend/ScannerPage.php:103
+#, php-format
+msgid "Signed in as %s"
+msgstr ""
+
+#. translators: 1: entries left, 2: entries in total.
+#: src/Infrastructure/CheckIn/ScanReport.php:34
+#, php-format
+msgid "%1$d of %2$d entries left."
+msgstr ""
+
+#. translators: %s: date and time of the last entry.
+#: src/Infrastructure/CheckIn/ScanReport.php:38
+#, php-format
+msgid "Last entry %s."
+msgstr ""
+
+#: src/Infrastructure/CheckIn/ScanReport.php:39
+msgid "No entries left on this ticket."
+msgstr ""
+
+#: src/Infrastructure/CheckIn/ScanReport.php:40
+msgid "This ticket was cancelled."
+msgstr ""
+
+#. translators: %s: date and time entry opens.
+#: src/Infrastructure/CheckIn/ScanReport.php:43
+#: src/Infrastructure/Delivery/TicketView.php:101
+#, php-format
+msgid "Entry opens %s."
+msgstr ""
+
+#. translators: %s: date and time the ticket stopped being valid.
+#: src/Infrastructure/CheckIn/ScanReport.php:47
+#, php-format
+msgid "Valid until %s."
+msgstr ""
+
+#: src/Infrastructure/CheckIn/ScanReport.php:49
+msgid "This ticket is for another product."
+msgstr ""
+
+#: src/Infrastructure/CheckIn/ScanReport.php:50
+msgid "Check the number or scan the code again."
+msgstr ""
+
+#: src/Infrastructure/CheckIn/ScanReport.php:51
+msgid "The entry went back to the ticket."
+msgstr ""
+
+#: src/Infrastructure/CheckIn/ScanReport.php:52
+msgid "This ticket has no entry to take back."
+msgstr ""
+
+#: src/Infrastructure/Delivery/Mail/TicketsEmail.php:62
+msgid "Sent to the customer once the tickets of a paid order are issued, and again from the order screen. Holds a QR code for every ticket and a PDF with all of them."
+msgstr ""
+
+#: src/Infrastructure/Delivery/Mail/TicketsEmail.php:76
+msgid "Your tickets for order #{order_number}"
+msgstr ""
+
+#: src/Infrastructure/Delivery/Mail/TicketsEmail.php:81
+msgid "Your tickets"
+msgstr ""
+
+#: src/Infrastructure/Delivery/Mail/TicketsEmail.php:86
+msgid "Show the QR code at the entrance, on the phone screen or printed."
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Infrastructure/Delivery/Mail/TicketsEmail.php:261
+#, php-format
+msgid "tickets-%s"
+msgstr ""
+
+#: src/Infrastructure/Delivery/TicketView.php:52
+msgid "When"
+msgstr ""
+
+#: src/Infrastructure/Delivery/TicketView.php:56
+msgid "Dates"
+msgstr ""
+
+#: src/Infrastructure/Delivery/TicketView.php:60
+msgid "Where"
+msgstr ""
+
+#. translators: 1: entries left, 2: entries in total.
+#: src/Infrastructure/Delivery/TicketView.php:65
+#, php-format
+msgid "%1$d of %2$d left"
+msgstr ""
+
+#: src/Infrastructure/Delivery/TicketView.php:97
+msgid "This ticket was cancelled and lets no one in."
+msgstr ""
+
+#: src/Infrastructure/Delivery/TicketView.php:98
+msgid "This ticket has already been used."
+msgstr ""
+
+#: src/Infrastructure/Delivery/TicketView.php:104
+msgid "The time to use this ticket is over."
+msgstr ""
+
+#: src/Infrastructure/Delivery/TicketView.php:105
+msgid "Show the QR code at the entrance."
+msgstr ""
+
+#: src/Infrastructure/Issuance/IssuanceHealth.php:42
+#: src/Infrastructure/Issuance/IssuanceHealth.php:69
+#: src/Infrastructure/Issuance/IssuanceHealth.php:120
+msgid "QR tickets match their orders"
+msgstr ""
+
+#: src/Infrastructure/Issuance/IssuanceHealth.php:70
+msgid "The plugin compares the tickets with their orders once a day. The first check has not run yet."
+msgstr ""
+
+#: src/Infrastructure/Issuance/IssuanceHealth.php:77
+msgid "The daily check of QR tickets does not run"
+msgstr ""
+
+#. translators: %s: date and time of the last check.
+#: src/Infrastructure/Issuance/IssuanceHealth.php:80
+#, php-format
+msgid "The last check ran on %s. Scheduled tasks of WordPress may be turned off or blocked on this site."
+msgstr ""
+
+#: src/Infrastructure/Issuance/IssuanceHealth.php:99
+msgid "The daily check put QR tickets of orders right"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: src/Infrastructure/Issuance/IssuanceHealth.php:102
+#, php-format
+msgid "%d order had tickets that did not match it, and the check fixed them. Some code on the site changes orders without the usual WooCommerce events."
+msgid_plural "%d orders had tickets that did not match them, and the check fixed them. Some code on the site changes orders without the usual WooCommerce events."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Infrastructure/Issuance/IssuanceHealth.php:113
+#: src/Kernel/Health/ErrorNotice.php:93
+#: src/Kernel/Health/ErrorNotice.php:126
+#: src/Kernel/Health/SiteHealth.php:98
+msgid "Open diagnostics"
+msgstr ""
+
+#: src/Infrastructure/Issuance/IssuanceHealth.php:121
+msgid "The daily check found no paid order without tickets and no tickets left on an unpaid order."
+msgstr ""
+
+#: src/Infrastructure/Issuance/TicketSync.php:76
+msgid "QR tickets sent to the customer by email."
+msgstr ""
+
+#. translators: %d: number of tickets.
+#: src/Infrastructure/Issuance/TicketSync.php:276
+#, php-format
+msgid "%d ticket issued"
+msgid_plural "%d tickets issued"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of tickets.
+#: src/Infrastructure/Issuance/TicketSync.php:278
+#, php-format
+msgid "%d ticket voided"
+msgid_plural "%d tickets voided"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of tickets.
+#: src/Infrastructure/Issuance/TicketSync.php:280
+#, php-format
+msgid "%d ticket restored"
+msgid_plural "%d tickets restored"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of tickets.
+#: src/Infrastructure/Issuance/TicketSync.php:282
+#, php-format
+msgid "%d ticket could not be saved, see the plugin log"
+msgid_plural "%d tickets could not be saved, see the plugin log"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: what changed, for example "2 tickets issued".
+#: src/Infrastructure/Issuance/TicketSync.php:287
+#, php-format
+msgid "QR tickets: %s."
+msgstr ""
+
+#: src/Infrastructure/Privacy/TicketPrivacy.php:98
+msgid "Tickets issued for orders with this email address, with their check-ins."
+msgstr ""
+
+#. translators: %d: order ID.
+#: src/Infrastructure/Privacy/TicketPrivacy.php:148
+#, php-format
+msgid "Attendee data of the QR tickets of order #%d is kept with the order."
+msgstr ""
+
+#: src/Infrastructure/Privacy/TicketPrivacy.php:215
+msgid "When an order with a ticket product is paid, the store issues a QR ticket for each item. A ticket holds the buyer email address, the attendee name if one is given, the product, the dates the ticket works and the number of entries. The link in the ticket email opens the ticket without an account, like a paper ticket."
+msgstr ""
+
+#: src/Infrastructure/Privacy/TicketPrivacy.php:216
+msgid "At the entrance staff scan the ticket. Each scan is logged with the time, the result, the staff member or staff link and the device name the staff typed. Staff see the attendee name on the scanner unless the store turned it off."
+msgstr ""
+
+#: src/Infrastructure/Privacy/TicketPrivacy.php:217
+msgid "To slow down guessing of ticket links, failed lookups are counted for a short time by a salted hash of the visitor IP address. The address itself is not stored."
+msgstr ""
+
+#. translators: %d: number of days.
+#: src/Infrastructure/Privacy/TicketPrivacy.php:223
+#, php-format
+msgid "The attendee name and email are removed from a ticket %d day after the ticket stops working, and when the personal data of its order is removed. The ticket number and the check-ins stay without them."
+msgid_plural "The attendee name and email are removed from a ticket %d days after the ticket stops working, and when the personal data of its order is removed. The ticket number and the check-ins stay without them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Infrastructure/Privacy/TicketPrivacy.php:231
+msgid "The attendee name and email are kept with the order and removed when the personal data of the order is removed. The ticket number and the check-ins stay without them."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:90
+msgid "There is no log for this day."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:115
+msgid "Logging and alerts"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:116
+msgid "Errors and warnings are always logged. Debug logging also records successful steps and switches itself off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:121
+#: src/Kernel/Admin/Diagnostics.php:219
+#: templates/ticket-page.php:117
+msgid "Save"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:126
+#: src/Kernel/Admin/Diagnostics.php:228
+msgid "Recent errors"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:131
+msgid "Log"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:146
+#: src/Kernel/Admin/Diagnostics.php:158
+msgid "Safe mode is on"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:146
+msgid "Set in wp-config.php. Storefront features are off until the constant is removed."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:152
+msgid "Safe mode is off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:152
+msgid "No repeated errors, every feature runs."
+msgstr ""
+
+#. translators: 1: date and time, 2: where the errors happened
+#: src/Kernel/Admin/Diagnostics.php:163
+#, php-format
+msgid "Since %1$s after repeated errors in %2$s. Storefront features are off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:172
+msgid "Turn it off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:182
+#: src/Kernel/Admin/Diagnostics.php:315
+#: src/Kernel/Health/SiteHealth.php:132
+msgid "Debug logging"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:183
+msgid "Errors and warnings are always logged. Debug logging also records successful steps and switches itself off. Keys and card data are never written."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:202
+msgid "Error digest"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:203
+msgid "One email a day when critical errors happen, nothing on quiet days."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:210
+msgid "Send the digest"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:229
+msgid "Errors and warnings of the plugin itself, the latest first."
+msgstr ""
+
+#. translators: %d: number of entries the list keeps.
+#: src/Kernel/Admin/Diagnostics.php:232
+#, php-format
+msgid "The list keeps the last %d, a repeat raises the count of its entry."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:245
+msgid "Safe mode is on, set in wp-config.php."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:251
+msgid "The plugin runs normally."
+msgstr ""
+
+#. translators: 1: date and time, 2: where the errors happened
+#: src/Kernel/Admin/Diagnostics.php:260
+#, php-format
+msgid "Safe mode is on since %1$s after repeated errors in %2$s. Storefront features are off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:269
+msgid "Turn safe mode off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:282
+msgid "Send one email a day when critical errors happen"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:285
+msgid "Send to"
+msgstr ""
+
+#. translators: %s: date and time
+#: src/Kernel/Admin/Diagnostics.php:302
+#: src/Kernel/Health/SiteHealth.php:118
+#, php-format
+msgid "On until %s"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:308
+#: src/Kernel/Health/SiteHealth.php:121
+#: src/Kernel/Health/SiteHealth.php:130
+msgid "Off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:309
+msgid "On for 1 hour"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:310
+msgid "On for 24 hours"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:311
+msgid "On for 7 days"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:317
+#: src/Kernel/Health/SiteHealth.php:115
+msgid "On, set in wp-config.php"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:337
+msgid "No errors or warnings so far."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:355
+#: src/Kernel/Admin/Diagnostics.php:364
+msgid "Level"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:356
+#: src/Kernel/Admin/Diagnostics.php:365
+msgid "Message"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:357
+#: src/Kernel/Admin/Diagnostics.php:366
+msgid "Times"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:371
+msgid "Pages of recent errors"
+msgstr ""
+
+#. translators: 1: first entry on the page, 2: last entry on the page, 3: number of entries.
+#: src/Kernel/Admin/Diagnostics.php:375
+#, php-format
+msgid "Entries %1$d to %2$d of %3$d"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:392
+msgid "Clear the list"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:409
+msgid "The log is kept by WooCommerce."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:411
+msgid "Open WooCommerce logs"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:420
+msgid "The log is empty."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:433
+msgid "Day"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:440
+msgid "Download"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:483
+#: src/Kernel/Health/ErrorNotice.php:106
+msgid "You are not allowed to do this."
+msgstr ""
+
+#. translators: 1: plugin name, 2: technical error message
+#: src/Kernel/BootFailure.php:30
+#, php-format
+msgid "%1$s could not start and is switched off. The rest of the site keeps working. Error: %2$s"
+msgstr ""
+
+#. translators: 1: site name, 2: plugin name
+#: src/Kernel/Health/ErrorDigest.php:79
+#, php-format
+msgid "[%1$s] %2$s reported critical errors"
+msgstr ""
+
+#. translators: 1: plugin name, 2: number of errors, 3: list of errors, 4: link to the diagnostics screen
+#: src/Kernel/Health/ErrorDigest.php:86
+#, php-format
+msgid ""
+"%1$s logged %2$d critical error in the last day.\n"
+"\n"
+"%3$s\n"
+"\n"
+"Details and the log: %4$s"
+msgid_plural ""
+"%1$s logged %2$d critical errors in the last day.\n"
+"\n"
+"%3$s\n"
+"\n"
+"Details and the log: %4$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name, 2: number of errors, 3: latest error message
+#: src/Kernel/Health/ErrorNotice.php:79
+#, php-format
+msgid "%1$s logged %2$d error in the last 24 hours. Latest: %3$s"
+msgid_plural "%1$s logged %2$d errors in the last 24 hours. Latest: %3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Kernel/Health/ErrorNotice.php:95
+msgid "Dismiss"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/ErrorNotice.php:119
+#, php-format
+msgid "%s is in safe mode after repeated errors. Its storefront features are off, the rest of the site works. Check the diagnostics, fix the cause and turn safe mode off."
+msgstr ""
+
+#: src/Kernel/Health/ErrorNotice.php:137
+msgid "Debug logging is on, set in wp-config.php."
+msgstr ""
+
+#. translators: %s: date and time
+#: src/Kernel/Health/ErrorNotice.php:141
+#, php-format
+msgid "Debug logging is on until %s."
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:69
+#, php-format
+msgid "%s reports no errors"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:71
+#, php-format
+msgid "%s reported errors in the last 24 hours"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:73
+#, php-format
+msgid "%s reported warnings in the last 24 hours"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:76
+msgid "The plugin keeps its own log of errors and warnings."
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:79
+msgid "Safe mode is on: storefront features are off until the cause is fixed and safe mode is turned off on the diagnostics screen."
+msgstr ""
+
+#. translators: %s: error message
+#: src/Kernel/Health/SiteHealth.php:85
+#, php-format
+msgid "Latest: %s"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:127
+msgid "Version"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:130
+msgid "On"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:134
+msgid "Log location"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:135
+msgid "WooCommerce logs"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:139
+msgid "Errors in the last 24 hours"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:143
+msgid "Latest warning or error"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:144
+msgid "None"
+msgstr ""
+
+#. translators: %d: number of days.
+#: src/Kernel/Privacy.php:47
+#, php-format
+msgid "The plugin keeps a technical log of errors and warnings so the store staff can fix problems. The log holds order and payment IDs, statuses and error codes. It does not hold names, email addresses, phone numbers, postal addresses, card numbers or API keys. Log entries are deleted after %d day."
+msgid_plural "The plugin keeps a technical log of errors and warnings so the store staff can fix problems. The log holds order and payment IDs, statuses and error codes. It does not hold names, email addresses, phone numbers, postal addresses, card numbers or API keys. Log entries are deleted after %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: list of user roles.
+#: src/Kernel/Privacy.php:62
+#, php-format
+msgid "Only users with these roles can read the logs: %s."
+msgstr ""
+
+#: src/Requirements.php:83
+msgid "Plugin cannot be activated"
+msgstr ""
+
+#. translators: 1: plugin name, 2: comma separated list of requirements
+#: src/Requirements.php:109
+#, php-format
+msgid "%1$s is not running. It needs %2$s."
+msgstr ""
+
+#: templates/account-tickets.php:17
+msgid "No tickets yet. They appear here once an order with tickets is paid."
+msgstr ""
+
+#: templates/account-tickets.php:32
+#: templates/emails/fluko-tickets.php:59
+#: templates/emails/plain/fluko-tickets.php:38
+#: templates/order-tickets.php:41
+msgid "Open the ticket"
+msgstr ""
+
+#. translators: %s: order number.
+#: templates/account-tickets.php:38
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: templates/email-order-tickets-plain.php:15
+#: templates/email-order-tickets.php:15
+#: templates/order-tickets.php:24
+msgid "Your ticket"
+msgid_plural "Your tickets"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/email-order-tickets.php:16
+msgid "The QR codes came in a separate email. They also open here:"
+msgstr ""
+
+#. translators: %s: customer first name.
+#: templates/emails/fluko-tickets.php:30
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#: templates/emails/fluko-tickets.php:32
+msgid "Hi,"
+msgstr ""
+
+#. translators: %s: order number.
+#: templates/emails/fluko-tickets.php:39
+#: templates/emails/plain/fluko-tickets.php:23
+#, php-format
+msgid "Here is your ticket for order #%s."
+msgid_plural "Here are your tickets for order #%s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/emails/fluko-tickets.php:42
+#: templates/emails/plain/fluko-tickets.php:26
+msgid "A PDF for printing is attached."
+msgstr ""
+
+#: templates/order-tickets.php:26
+msgid "The names on the tickets are saved."
+msgstr ""
+
+#: templates/order-tickets.php:28
+msgid "The names could not be saved. Reload the page and try again."
+msgstr ""
+
+#: templates/order-tickets.php:31
+msgid "Enter the name of the person who comes on each ticket. You can change it until the ticket is used."
+msgstr ""
+
+#: templates/order-tickets.php:46
+#: templates/ticket-page.php:114
+msgid "Attendee name"
+msgstr ""
+
+#: templates/order-tickets.php:61
+msgid "Save names"
+msgstr ""
+
+#. translators: %s: shop name.
+#: templates/scanner-page.php:27
+#, php-format
+msgid "Check-in - %s"
+msgstr ""
+
+#: templates/scanner-page.php:34
+msgid "Number"
+msgstr ""
+
+#: templates/scanner-page.php:38
+msgid "Check-in"
+msgstr ""
+
+#: templates/scanner-page.php:46
+msgid "Sign in to check tickets"
+msgstr ""
+
+#: templates/scanner-page.php:48
+msgid "This account cannot check tickets. Ask the shop owner for the Ticket checker role or for a staff link."
+msgstr ""
+
+#: templates/scanner-page.php:50
+msgid "Use an account that can check tickets. Staff without an account open the personal link they got from the shop on this phone."
+msgstr ""
+
+#: templates/scanner-page.php:52
+#: templates/scanner-page.php:58
+msgid "Sign in"
+msgstr ""
+
+#: templates/scanner-page.php:56
+msgid "This staff link no longer works"
+msgstr ""
+
+#: templates/scanner-page.php:57
+msgid "It has expired or was turned off. Ask the shop for a new link, or sign in with an account that can check tickets."
+msgstr ""
+
+#. translators: 1: tickets checked in, 2: tickets sold.
+#: templates/scanner-page.php:66
+#, php-format
+msgid "%1$s of %2$s checked in"
+msgstr ""
+
+#: templates/scanner-page.php:77
+msgid "Start camera"
+msgstr ""
+
+#: templates/scanner-page.php:80
+msgid "Stop camera"
+msgstr ""
+
+#: templates/scanner-page.php:87
+#: templates/ticket-page.php:64
+msgid "Take back this entry"
+msgstr ""
+
+#: templates/scanner-page.php:94
+#: templates/ticket-page.php:64
+msgid "Check in"
+msgstr ""
+
+#: templates/scanner-page.php:96
+msgid "A USB or Bluetooth scanner types into this field and sends the code by itself."
+msgstr ""
+
+#: templates/scanner-page.php:100
+msgid "Recent scans on this phone"
+msgstr ""
+
+#: templates/scanner-page.php:101
+msgid "No scans yet."
+msgstr ""
+
+#: templates/scanner-page.php:110
+msgid "Done"
+msgstr ""
+
+#: templates/scanner-page.php:115
+msgid "Tickets to check"
+msgstr ""
+
+#: templates/scanner-page.php:116
+msgid "Tickets for other products are refused. With nothing picked, all tickets pass."
+msgstr ""
+
+#: templates/scanner-page.php:119
+msgid "Name of this phone in the log"
+msgstr ""
+
+#: templates/scanner-page.php:120
+msgid "Main entrance"
+msgstr ""
+
+#: templates/scanner-page.php:121
+msgid "Sound"
+msgstr ""
+
+#: templates/scanner-page.php:122
+msgid "Vibration, where the phone supports it"
+msgstr ""
+
+#: templates/scanner-page.php:123
+msgid "Forget the staff link on this phone"
+msgstr ""
+
+#: templates/scanner-page.php:128
+msgid "The scanner needs JavaScript. Turn it on in the browser settings."
+msgstr ""
+
+#: templates/ticket-missing.php:32
+msgid "Check that the link was copied whole, or open the ticket from the email or from your account in the shop."
+msgstr ""
+
+#: templates/ticket-missing.php:34
+msgid "Go to the shop"
+msgstr ""
+
+#: templates/ticket-page.php:54
+msgid "Staff check-in"
+msgstr ""
+
+#: templates/ticket-page.php:76
+msgid "Turn up the screen brightness at the entrance."
+msgstr ""
+
+#: templates/ticket-page.php:104
+msgid "Download PDF"
+msgstr ""
+
+#: templates/ticket-page.php:107
+msgid "Add to calendar"
+msgstr ""
+
+#: templates/ticket-pdf.php:50
+msgid "The QR code opens the ticket online. Show it on a phone or on this sheet."
+msgstr ""

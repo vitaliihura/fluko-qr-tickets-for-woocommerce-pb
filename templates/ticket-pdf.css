@@ -1,0 +1,20 @@
+/* Styles of the PDF ticket, read by dompdf only: CSS 2.1, tables for layout. */
+@page { margin: 18mm 16mm; }
+body { font-family: "DejaVu Sans", sans-serif; font-size: 11pt; color: #161616; }
+.page { page-break-after: always; }
+.page:last-child { page-break-after: auto; }
+.band { height: 3mm; margin: 0 0 6mm; }
+.logo { max-height: 16mm; max-width: 60mm; margin: 0 0 3mm; }
+.shop { margin: 0 0 4mm; font-size: 10pt; color: #4a4a4a; }
+h1 { margin: 0 0 6mm; font-size: 20pt; line-height: 1.2; }
+.state { margin: 0 0 6mm; font-size: 10pt; color: #4a4a4a; }
+.state-void, .state-used, .state-ended { color: #b3261e; font-weight: bold; }
+table { width: 100%; border-collapse: collapse; }
+td { vertical-align: top; }
+.qr { width: 62mm; padding-right: 8mm; }
+.qr img { width: 62mm; height: 62mm; }
+.label { margin: 0; font-size: 8.5pt; color: #4a4a4a; text-transform: uppercase; letter-spacing: 0.5pt; }
+.value { margin: 1mm 0 4mm; font-size: 11pt; }
+.number { font-size: 16pt; font-weight: bold; letter-spacing: 1pt; }
+.terms { margin-top: 8mm; padding-top: 4mm; border-top: 0.5pt solid #d6d6d2; font-size: 9pt; color: #4a4a4a; }
+.link { margin-top: 8mm; font-size: 8.5pt; color: #4a4a4a; }

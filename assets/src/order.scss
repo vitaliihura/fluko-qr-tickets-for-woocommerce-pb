@@ -1,0 +1,21 @@
+// QR tickets box on the order screen, on top of the Fluko kit. The kit
+// stretches buttons for the narrow side boxes; this box sits in the wide
+// column, so its buttons fit their text.
+
+.fluko-admin.fluko-admin--box.fluko-tickets-order .fluko-btn {
+    width: auto;
+    min-height: var(--fluko-admin-control-height-xs);
+}
+
+.fluko-admin .fluko-tickets-order__note {
+    display: block;
+    margin-block-start: 4px;
+    color: var(--fluko-admin-text-muted);
+    font-size: var(--fluko-admin-font-size-sm);
+}
+
+.fluko-admin .fluko-tickets-order__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}

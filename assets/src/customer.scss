@@ -1,0 +1,80 @@
+// Tickets on the order page and in My Account.
+
+// The card frame uses two classes: themes reset ul and li by element
+// (margin, padding, border: 0), and a zero weight rule loses to that. Any
+// theme rule written for these classes still wins without !important. Type,
+// colours and fields sit in :where(), so the theme decides them.
+
+:where(.fluko-tickets-customer) {
+    margin: 0 0 2em;
+}
+
+.fluko-tickets-customer .fluko-tickets-customer__list {
+    display: grid;
+    gap: 12px;
+    margin: 0 0 1em;
+    padding: 0;
+    list-style: none;
+}
+
+.fluko-tickets-customer .fluko-tickets-customer__item {
+    display: grid;
+    gap: 4px;
+    margin: 0;
+    padding: 14px 16px;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 10px;
+}
+
+:where(.fluko-tickets-customer__name) {
+    font-weight: 600;
+}
+
+:where(.fluko-tickets-customer__code) {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    letter-spacing: 0.04em;
+}
+
+:where(
+    .fluko-tickets-customer__state,
+    .fluko-tickets-customer__fact,
+    .fluko-tickets-customer__hint,
+    .fluko-tickets-customer__label
+) {
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+:where(.fluko-tickets-customer__item--void) {
+    opacity: 0.6;
+}
+
+:where(.fluko-tickets-customer__row) {
+    margin: 6px 0 0;
+    padding: 0;
+}
+
+:where(.fluko-tickets-customer__label) {
+    display: block;
+    margin: 0 0 4px;
+}
+
+// A plain field for themes that leave inputs to the browser, block themes
+// among them. Any input rule of the theme replaces it.
+:where(.fluko-tickets-customer__input) {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 360px;
+    min-height: 2.5em;
+    padding: 0.5em 0.75em;
+    font: inherit;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    border-radius: 6px;
+}
+
+:where(.fluko-tickets-customer__links) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 4px;
+}

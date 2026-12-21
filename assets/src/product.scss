@@ -1,0 +1,79 @@
+// Product screen and product list. These are core screens, so the fields
+// keep the look of WooCommerce: only layout and the notice colours are set
+// here, on the admin colour scheme where core has them.
+
+// WooCommerce names the tab item after the tab key, so the class is not BEM.
+/* stylelint-disable-next-line selector-class-pattern */
+#woocommerce-product-data ul.wc-tabs li.fluko_tickets_options a::before {
+    content: "\f524";
+    font-family: dashicons, sans-serif;
+}
+
+// A dot on the tab when the settings need a look.
+#woocommerce-product-data ul.wc-tabs li.fluko-tickets-tab--issues a::after {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-left: 6px;
+    border-radius: 50%;
+    background: #dba617;
+    vertical-align: middle;
+}
+
+// Core lays out text and number inputs of the panel this way but leaves
+// date inputs out, which puts their help tip in front of the field.
+/* stylelint-disable-next-line selector-class-pattern */
+.woocommerce_options_panel[data-fluko-tickets-settings] {
+    input[type="date"],
+    input[type="datetime-local"] {
+        float: left;
+        width: 50%;
+    }
+}
+
+.fluko-tickets-issues {
+    margin: 9px 12px;
+    padding: 8px 12px;
+    border-left: 4px solid #dba617;
+    background: #fcf9e8;
+
+    p,
+    ul {
+        margin: 4px 0;
+        padding: 0;
+    }
+
+    li {
+        margin: 2px 0 2px 16px;
+        list-style: disc;
+    }
+}
+
+.fluko-tickets-variation {
+    clear: both;
+    padding-top: 4px;
+    border-top: 1px solid #eee;
+
+    // A core class inside the variation row.
+    /* stylelint-disable-next-line selector-class-pattern */
+    .options_group {
+        border: 0;
+    }
+
+    .fluko-tickets-issues {
+        margin: 4px 0;
+    }
+}
+
+// Hidden by the script; core sets display on these rows itself.
+.fluko-tickets-variation [hidden],
+[data-fluko-tickets-settings] [hidden] {
+    display: none !important;
+}
+
+// WordPress names the list column after its key.
+/* stylelint-disable-next-line selector-class-pattern */
+.column-fluko_tickets {
+    width: 12%;
+}

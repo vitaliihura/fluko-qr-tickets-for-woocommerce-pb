@@ -1,0 +1,289 @@
+// The ticket page is a document of its own, so the plugin sets its look in
+// full. System fonts only: no web fonts load on a phone at the door.
+
+* {
+    box-sizing: border-box;
+}
+
+.fluko-ticket-body {
+    margin: 0;
+    padding: 16px;
+    color: #161616;
+    font:
+        16px/1.5 system-ui,
+        -apple-system,
+        "Segoe UI",
+        Roboto,
+        sans-serif;
+    background: #f3f3f1;
+}
+
+.fluko-ticket {
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 24px 20px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #e3e3df;
+    // The shop colour, set on the element from the plugin settings.
+    border-top: 6px solid var(--fluko-ticket-brand, #161616);
+    border-radius: 20px;
+}
+
+.fluko-ticket__logo {
+    display: block;
+    max-width: 200px;
+    max-height: 60px;
+    margin: 0 auto 8px;
+}
+
+.fluko-ticket__shop {
+    margin: 0 0 4px;
+    color: #4a4a4a;
+    font-size: 14px;
+}
+
+.fluko-ticket__name {
+    margin: 0 0 14px;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.fluko-ticket__state {
+    display: inline-block;
+    margin: 0;
+    padding: 4px 14px;
+    color: #0b5d2a;
+    font-weight: 600;
+    font-size: 15px;
+    background: #e3f4e8;
+    border-radius: 999px;
+}
+
+.fluko-ticket__note {
+    margin: 6px 0 16px;
+    color: #4a4a4a;
+    font-size: 14px;
+}
+
+.fluko-ticket--void .fluko-ticket__state,
+.fluko-ticket--used .fluko-ticket__state,
+.fluko-ticket--ended .fluko-ticket__state {
+    color: #8c1d18;
+    background: #fbe4e2;
+}
+
+.fluko-ticket__qr svg {
+    display: block;
+    width: min(100%, 320px);
+    height: auto;
+    margin: 0 auto;
+}
+
+.fluko-ticket__hint {
+    margin: 8px 0 0;
+    color: #4a4a4a;
+    font-size: 13px;
+}
+
+.fluko-ticket__code {
+    margin: 20px 0 0;
+}
+
+.fluko-ticket__label {
+    display: block;
+    color: #4a4a4a;
+    font-size: 13px;
+}
+
+.fluko-ticket__number {
+    font:
+        600 24px/1.3 ui-monospace,
+        "SF Mono",
+        Menlo,
+        Consolas,
+        monospace;
+    letter-spacing: 0.06em;
+}
+
+.fluko-ticket__facts {
+    margin: 20px 0 0;
+    padding: 0;
+    text-align: start;
+    border-top: 1px solid #e3e3df;
+}
+
+.fluko-ticket__fact {
+    padding: 10px 0;
+    border-bottom: 1px solid #e3e3df;
+
+    dt {
+        color: #4a4a4a;
+        font-size: 13px;
+    }
+
+    dd {
+        margin: 2px 0 0;
+        overflow-wrap: anywhere;
+    }
+}
+
+.fluko-ticket__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin: 20px 0 0;
+}
+
+.fluko-ticket__button {
+    display: inline-block;
+    padding: 10px 18px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    background: #161616;
+    border: 1px solid #161616;
+    border-radius: 999px;
+}
+
+.fluko-ticket__button--line {
+    color: #161616;
+    background: #fff;
+}
+
+.fluko-ticket__button:focus-visible {
+    outline: 2px solid #161616;
+    outline-offset: 2px;
+}
+
+.fluko-ticket__terms,
+.fluko-ticket__text {
+    margin: 20px 0 0;
+    color: #4a4a4a;
+    font-size: 14px;
+    text-align: start;
+}
+
+.fluko-ticket__holder {
+    margin: 20px 0 0;
+    text-align: start;
+}
+
+.fluko-ticket__holder-row {
+    display: flex;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.fluko-ticket__input {
+    flex: 1;
+    min-width: 0;
+    padding: 9px 12px;
+    font: inherit;
+    border: 1px solid #b8b8b2;
+    border-radius: 10px;
+}
+
+.fluko-ticket__input:focus-visible {
+    outline: 2px solid #161616;
+    outline-offset: 1px;
+}
+
+// The name fact shown only on paper, where the name form is hidden.
+.fluko-ticket__fact--print {
+    display: none;
+}
+
+@media print {
+    .fluko-ticket-body {
+        background: #fff;
+    }
+
+    // The brand band stays: printers print borders even without backgrounds.
+    .fluko-ticket {
+        border: 0;
+        border-top: 6px solid var(--fluko-ticket-brand, #161616);
+        border-radius: 0;
+    }
+
+    .fluko-ticket__fact--print {
+        display: block;
+    }
+
+    .fluko-ticket__actions,
+    .fluko-ticket__holder,
+    .fluko-ticket__hint {
+        display: none;
+    }
+}
+
+// Check-in box for staff, seen only by people who may check tickets.
+.fluko-ticket__staff {
+    margin: 0 0 18px;
+    padding: 14px 16px;
+    color: #fff;
+    text-align: left;
+    background: #2e4a7a;
+    border-radius: 16px;
+
+    .fluko-ticket__button {
+        color: #161616;
+        background: #fff;
+        border-color: #fff;
+    }
+
+    .fluko-ticket__button--line {
+        color: #fff;
+        background: transparent;
+    }
+}
+
+.fluko-ticket__staff--go {
+    background: #0b6b2f;
+}
+
+.fluko-ticket__staff--stop {
+    background: #b42318;
+}
+
+.fluko-ticket__staff-label {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    opacity: 0.85;
+}
+
+.fluko-ticket__staff-title {
+    margin: 2px 0 0;
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.fluko-ticket__staff-note {
+    margin: 4px 0 0;
+    font-size: 15px;
+}
+
+.fluko-ticket__staff-form {
+    margin: 12px 0 0;
+}
+
+.fluko-ticket__staff-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #fff;
+    font-size: 14px;
+}
+
+button.fluko-ticket__button {
+    min-height: 44px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}

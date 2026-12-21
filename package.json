@@ -1,0 +1,39 @@
+{
+    "name": "fluko-qr-tickets-for-woocommerce",
+    "version": "1.0.0",
+    "private": true,
+    "description": "QR code tickets for any WooCommerce product: a ticket per unit, email with QR and PDF, and check-in from a phone browser.",
+    "license": "GPL-2.0-or-later",
+    "engines": {
+        "node": ">=24"
+    },
+    "scripts": {
+        "build": "wp-scripts build",
+        "start": "wp-scripts start",
+        "lint:js": "wp-scripts lint-js assets/src",
+        "lint:style": "wp-scripts lint-style \"assets/src/**/*.{css,scss}\"",
+        "format": "prettier --write assets/src",
+        "check:format": "prettier --check assets/src",
+        "test:js": "node --test \"tests/js/*.test.mjs\""
+    },
+    "dependencies": {
+        "@wordpress/i18n": "7.3.0",
+        "barcode-detector": "3.2.6"
+    },
+    "devDependencies": {
+        "@fontsource-variable/inter": "5.3.0",
+        "@fontsource-variable/unbounded": "5.3.0",
+        "@playwright/test": "1.64.1",
+        "@woocommerce/dependency-extraction-webpack-plugin": "5.1.0",
+        "@wordpress/browserslist-config": "7.3.0",
+        "@wordpress/prettier-config": "5.3.0",
+        "@wordpress/scripts": "37.3.0",
+        "autoprefixer": "10.7.1",
+        "copy-webpack-plugin": "14.0.0",
+        "cssnano": "6.1.2",
+        "prettier": "npm:wp-prettier@3.9.6"
+    },
+    "overrides": {
+        "domutils": "4.1.2"
+    }
+}
